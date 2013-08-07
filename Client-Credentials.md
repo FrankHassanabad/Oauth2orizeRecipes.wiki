@@ -1,6 +1,3 @@
-Client Credentials
-=============
-
 Here I'll show how to test OAuth2orize with the grant type of Client Credentials.  
 
 References from the RFC:     

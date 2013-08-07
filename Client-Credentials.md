@@ -16,7 +16,7 @@ node app.js
 
 If you open your browser and go to
 
-```
+```html
 https://localhost:3000
 ```
 
@@ -29,7 +29,7 @@ OAuth 2.0 Authorization Server
 which means it's up and running
 
 In your Advanced Rest Client use this URL with GET
-```
+```html
 https://localhost:3000/oauth/token
 ```
 
@@ -47,17 +47,17 @@ grant_type=client_credentials
 ```
 
 Click send and you should get back your access token that looks like this
-```
+```json
 {
-access_token: "olXb4TafbiUs8UGeNPLmD65OfyiqnAlYeS85wE6Rg5AqK4Pe0dpL4CgUafYg4a1OYtXNpL86TjCH7DgKMBtsmLvvRuBYPkayC1u4a9bARvNizv3dpWKCBnywWzqOzN9JMgamAneI3QJLfzk0LhOlCzlM1TvBVG0Iqu3lP0MCFdzeRV6LgVmKC1zXNpbnqCoaFanbqk1725wdUs2ltXBAhbJY0ZuFiMUNmMsx7q39TR6GfzTchUKNEEKYso33UqYP"
-expires_in: 3600
-token_type: "bearer"
+"access_token": "olXb4TafbiUs8UGeNPLmD65OfyiqnAlYeS85wE6Rg5AqK4Pe0dpL4CgUafYg4a1OYtXNpL86TjCH7DgKMBtsmLvvRuBYPkayC1u4a9bARvNizv3dpWKCBnywWzqOzN9JMgamAneI3QJLfzk0LhOlCzlM1TvBVG0Iqu3lP0MCFdzeRV6LgVmKC1zXNpbnqCoaFanbqk1725wdUs2ltXBAhbJY0ZuFiMUNmMsx7q39TR6GfzTchUKNEEKYso33UqYP",
+"expires_in": 3600,
+"token_type": "bearer"
 }
 ```
 
 From here you exchange the access token for access to a resource.  We'll access the api/userinfo resource.  In your Advanced Rest Client use this URL with GET
 
-```
+```html
 http://localhost:3000/api/clientinfo
 ```
 
@@ -69,11 +69,11 @@ Authorization: Bearer olXb4TafbiUs8UGeNPLmD65OfyiqnAlYeS85wE6Rg5AqK4Pe0dpL4CgUaf
 
 You should then get back your client id like so
 
-```
+```json
 {
-client_id: "1"
-name: "Samplr"
-scope: "*"
+"client_id": "1",
+"name": "Samplr",
+"scope": "*"
 }
 ```
 

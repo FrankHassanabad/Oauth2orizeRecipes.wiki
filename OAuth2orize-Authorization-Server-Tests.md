@@ -12,7 +12,7 @@ git checkout master
 ```
 
 ### Examples of using each grant type
-[Authorization Code](https://github.com/FrankHassanabad/oauth2orize/wiki/Authorization-code)  
-[Implicit](https://github.com/FrankHassanabad/oauth2orize/wiki/Implicit)  
-[Resource Owner Password Credentials](https://github.com/FrankHassanabad/oauth2orize/wiki/Resource-Owner-Password-Credentials)  
-[Client Credentials](https://github.com/FrankHassanabad/oauth2orize/wiki/Client-Credentials)
+[Authorization Code](https://github.com/FrankHassanabad/Oauth2orizeRecipes/wiki/Authorization-code)  
+[Implicit](https://github.com/FrankHassanabad/Oauth2orizeRecipes/wiki/wiki/Implicit)  
+[Resource Owner Password Credentials](https://github.com/FrankHassanabad/Oauth2orizeRecipes/wiki/Resource-Owner-Password-Credentials)  
+[Client Credentials](https://github.com/FrankHassanabad/Oauth2orizeRecipes/wiki/Client-Credentials)

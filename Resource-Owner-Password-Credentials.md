@@ -42,7 +42,7 @@ Authorization: Basic YWJjMTIzOnNzaC1zZWNyZXQ=
 ```
 
 In the payload section you want to set the Content-Type header to application/x-www-form-urlencoded and this to the raw payload
-```
+```html
 grant_type=password&username=bob&password=secret
 ```
 

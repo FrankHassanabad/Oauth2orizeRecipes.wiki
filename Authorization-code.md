@@ -16,7 +16,7 @@ node app.js
 
 If you open your browser and go to
 
-```
+```html
 https://localhost:3000
 ```
 
@@ -30,7 +30,7 @@ which means it's up and running
 
 Put this directly into your browser
 
-```
+```url
 https://localhost:3000/dialog/authorize?redirect_uri=https://localhost:3000&response_type=code&client_id=abc123
 ```
 

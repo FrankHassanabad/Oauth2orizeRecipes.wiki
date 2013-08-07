@@ -1,4 +1,4 @@
-Welcome to the Oauth2orizeRecipes.  Here you will find various recipes for OAuth2 solutions built on top of the [OAuth2orize](https://github.com/jaredhanson/oauth2orize) framework.
+Welcome to the OAuth2orizeRecipes.  Here you will find various recipes for OAuth2 solutions built on top of the [OAuth2orize](https://github.com/jaredhanson/oauth2orize) framework.
 
 ## OAuth2orize Authorization Server Tests
 

@@ -47,13 +47,13 @@ Do you approve?
 
 Click the [Allow] button and you will be redirected back to your above redirect_uri with the access token attached as a query parameter like so
 
-```
+```html
 https://localhost:3000/#access_token=w7wVoFWCdnHveY4d6z6eBpkWbYNt5pxPVTq2algty3GiedVvpzNjp80hPFiX2yInN0HaLTCRBYMOAyLjGto8Ij4kt2J7TIbA7abmpQpA7q0FrsrHvLTdhDbwuBwn7pfqwJWHS2Q9KImkq2NHO6YdnSfueaZa2s2DH6pedX81AoKeXnJDQAfYVcOlMSUHWem7sECWDasornKejhYChkMNt76pMt1TGNNZwnzFzJqSifXeDyUHhq6cGHavP4WDWyxD&expires_in=3600&token_type=bearer
 ```
 
 From here you exchange the access token for access to a resource.  We'll access the api/userinfo resource.  In your Advanced Rest Client use this URL with GET
 
-```
+```html
 https://localhost:3000/api/userinfo
 ```
 

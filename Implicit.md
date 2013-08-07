@@ -16,7 +16,7 @@ node app.js
 
 If you open your browser and go to
 
-```
+```html
 https://localhost:3000
 ```
 

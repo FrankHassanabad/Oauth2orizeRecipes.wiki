@@ -30,7 +30,7 @@ which means it's up and running
 
 Put this directly into your browser
 
-```url
+```html
 https://localhost:3000/dialog/authorize?redirect_uri=https://localhost:3000&response_type=code&client_id=abc123
 ```
 
@@ -47,19 +47,19 @@ Do you approve?
 
 Click the [Allow] button and you will be redirected back to your above redirect_uri with the code attached as a query parameter like so
 
-```
+```html
 https://localhost:3000/?code=7HMEo1VA1xVS6EkJ
 ```
 
 That's your authorization code.  You will need to exchange that for a token.  Go to your Advanced Rest Client and do a POST using the URL of
 
-```
+```html
 https://localhost:3000/oauth/token
 ```
 
 The Raw payload of:
 
-```
+```html
 code=7HMEo1VA1xVS6EkJ&redirect_uri=https://localhost:3000&client_id=abc123&client_secret=ssh-secret&grant_type=authorization_code
 ```
 
@@ -76,7 +76,7 @@ Then you'll get back your token which will look like this:
 
 From there you exchange that for access to a resource.  We'll access the api/userinfo resource.  In your Advanced Rest Client use this URL with GET
 
-```
+```html
 https://localhost:3000/api/userinfo
 ```
 

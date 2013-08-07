@@ -69,8 +69,8 @@ Then you'll get back your token which will look like this:
 ```
 {
 access_token: "nvhxw0MQf9CPbT2fr8FN4uUvGCSmCE2MiTIo14mniaaI5lJiLUwhs1OJc1d6blyJVFfPjlyFX0BhmCgJicpCdfoxJPbsYzl34FLKQDfRjC4uB9F9LlPoMmRrd98g8HN1pqCs6LYMNV24QXfvar87bSKx8f1K5F1gyWsgHbiaa9DpyHNC0NmaXz1ojDprw0aCfGlbZ6osvMng9tTWR1LmegtEJrHslPvRIq0CPXiS2l81VPAPNLUgDYivSnzEY0q7"
-expires_in: 3600
-token_type: "bearer"
+"expires_in": 3600
+"token_type": "bearer"
 }
 ```
 
@@ -90,9 +90,9 @@ You should then get back your user id like so
 
 ```
 {
-user_id: "1"
-name: "Bob Smith"
-scope: "*"
+"user_id": "1"
+"name": "Bob Smith"
+"scope": "*"
 }
 ```
 

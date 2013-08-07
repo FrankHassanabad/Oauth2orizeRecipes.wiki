@@ -30,7 +30,7 @@ which means it's up and running
 
 Put this directly into your browser
 
-```
+```html
 https://localhost:3000/dialog/authorize?redirect_uri=https://localhost:3000&response_type=token&client_id=abc123
 ```
 

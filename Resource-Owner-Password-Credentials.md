@@ -1,4 +1,4 @@
-Here I'll show how to test OAuth2orize with the grant type of Resource Owner Password Credentials.  
+Here I'll show how to test Authorization Server with the grant type of Resource Owner Password Credentials.  
 
 References from the RFC:     
 [Resource Owner Password Credentials](http://tools.ietf.org/html/rfc6749#section-1.3.3)  

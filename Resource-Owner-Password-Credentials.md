@@ -1,6 +1,3 @@
-Resource Owner Password Credentials
-=============
-
 Here I'll show how to test OAuth2orize with the grant type of Resource Owner Password Credentials.  
 
 References from the RFC:     

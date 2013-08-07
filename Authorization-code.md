@@ -1,4 +1,4 @@
-Here I'll show how to test OAuth2orize with the grant type of Authorization Code.  
+Here I'll show how to test the Authorization Server with the grant type of Authorization Code.  
 
 References from the RFC:     
 [Authorization Code](http://tools.ietf.org/html/rfc6749#section-1.3.1)  

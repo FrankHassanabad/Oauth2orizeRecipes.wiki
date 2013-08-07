@@ -1,6 +1,3 @@
-Authorization Code 
-=============
-
 Here I'll show how to test OAuth2orize with the grant type of Authorization Code.  
 
 References from the RFC:     

@@ -1,0 +1,83 @@
+Resource Owner Password Credentials
+=============
+
+Here I'll show how to test OAuth2orize with the grant type of Resource Owner Password Credentials.  
+
+References from the RFC:     
+[Resource Owner Password Credentials](http://tools.ietf.org/html/rfc6749#section-1.3.3)  
+[Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)
+
+For this to work you will need to install the [Advanced Rest Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo?hl=en-US) for some of these steps.
+
+Install dependencies and run the oauth2orize node server
+
+```
+cd oauth2orize/examples/all-grants
+npm install
+node app.js
+```
+
+If you open your browser and go to
+
+```
+https://localhost:3000
+```
+
+You should see the plain text of 
+
+```
+OAuth 2.0 Authorization Server
+```
+
+which means it's up and running
+
+In your Advanced Rest Client use this URL with GET
+```
+https://localhost:3000/oauth/token
+```
+
+In the header section add the key of Authorization with the value of the client id and client secret of one of the clients, separated by a ":" and base64 encoded.  You can use any online base64 encoder like this [one](http://www.motobit.com/util/base64-decoder-encoder.asp) to help you out.
+
+It will look like this in Raw if you're using "abc123:ssh-secret"
+
+```
+Authorization: Basic YWJjMTIzOnNzaC1zZWNyZXQ=
+```
+
+In the payload section you want to set the Content-Type header to application/x-www-form-urlencoded and this to the raw payload
+```
+grant_type=password&username=bob&password=secret
+```
+
+Click send and you should get back your access token that looks like this
+```
+{
+access_token: "lTCGXgP0K6w2NTz9Zgi9UuBRgGc2dnWEwXsMUAmHz0V2aiKqLtoEFskhxWaGARgXHv3aDnzqfcxZ6IInVHt0R6yaszPmVhhGFKEPMs6Q2i3HJ8XA0KyoGd103zxlk0Gz5fKhHZOgO6n5qa0B0qKS2PYewn8bFkvT04sPxY4DDzQFhjuO4sRahoPV3OazMpomUWBNCEKrFSTjfgIRvfvqiOpDFcfT3Mj0hphcbSS5MLZWL2zkWWXC6AndXgbO7njk"
+expires_in: 3600
+token_type: "bearer"
+}
+```
+
+From here you exchange the access token for access to a resource.  We'll access the api/userinfo resource.  In your Advanced Rest Client use this URL with GET
+
+```
+https://localhost:3000/api/userinfo
+```
+
+In the header section add the key of Authorization with the value of your access_token.  It will look like this in Raw
+
+```
+Authorization: Bearer lTCGXgP0K6w2NTz9Zgi9UuBRgGc2dnWEwXsMUAmHz0V2aiKqLtoEFskhxWaGARgXHv3aDnzqfcxZ6IInVHt0R6yaszPmVhhGFKEPMs6Q2i3HJ8XA0KyoGd103zxlk0Gz5fKhHZOgO6n5qa0B0qKS2PYewn8bFkvT04sPxY4DDzQFhjuO4sRahoPV3OazMpomUWBNCEKrFSTjfgIRvfvqiOpDFcfT3Mj0hphcbSS5MLZWL2zkWWXC6AndXgbO7njk
+```
+
+You should then get back your user id like so
+
+```
+{
+user_id: "1"
+name: "Bob Smith"
+scope: "*"
+}
+```
+
+And there you go, Enjoy!

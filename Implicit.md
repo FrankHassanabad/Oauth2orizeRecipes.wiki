@@ -6,7 +6,7 @@ References from the RFC:
 
 For this to work you will need to install the [Advanced Rest Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo?hl=en-US) for some of these steps.
 
-Install dependencies and run the oauth2orize node server
+Install dependencies and run the authorization node server
 
 ```
 cd cd Oauth2orizeRecipes/authorization-server

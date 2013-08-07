@@ -9,7 +9,7 @@ For this to work you will need to install the [Advanced Rest Client](https://chr
 Install dependencies and run the oauth2orize node server
 
 ```
-cd oauth2orize/examples/all-grants
+cd Oauth2orizeRecipes/authorization-server
 npm install
 node app.js
 ```

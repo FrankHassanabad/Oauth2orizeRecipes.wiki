@@ -9,7 +9,7 @@ For this to work you will need to install the [Advanced Rest Client](https://chr
 Install dependencies and run the authorization node server
 
 ```
-cd cd Oauth2orizeRecipes/authorization-server
+cd Oauth2orizeRecipes/authorization-server
 npm install
 node app.js
 ```
@@ -65,11 +65,11 @@ Authorization: Bearer w7wVoFWCdnHveY4d6z6eBpkWbYNt5pxPVTq2algty3GiedVvpzNjp80hPF
 
 You should then get back your user id like so
 
-```
+```json
 {
-user_id: "1"
-name: "Bob Smith"
-scope: "*"
+"user_id": "1",
+"name": "Bob Smith",
+"scope": "*"
 }
 ```
 

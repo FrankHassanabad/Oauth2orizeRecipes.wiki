@@ -78,4 +78,27 @@ You should then get back your user id like so
 }
 ```
 
+The scope=offline_access is optional above and by default if it is left out you will not get a refresh token.  However, if you do get a refresh token and want to retrieve an access token from it then you would use the same token endpoint above.  Go to your Advanced Rest Client and do a POST using the URL of
+
+```html
+https://localhost:3000/oauth/token
+```
+
+The Raw payload of:
+
+```html
+grant_type=refresh_token&refresh_token=c9pEaQvTXmJKm0CC5Aqu84HHvh2fDvxJ0LwAyf5Gn2IvwWxomK3V66WqAj0EiFBGDIwIQBm5TADAkoXlbuOSl2dEXBNs38k7Cl8G4aqFrJZXkBhpuB4oxGpCLAhndbSSX05cGfq1uNEAk3cRXKK7EHnLnYCJ2J5RfHaQwKVss8YFBrbpYEdODZ0Y0rKzKn0vNW3GSkhqIh7HnypqrKyH3054Qz8omPD9KZD1uBlFFM2aQH88qHMRV2X1zO2u0ViT
+```
+
+And set your content-type to: application/x-www-form-urlencoded  
+Then you'll get back your token which will look like this:
+
+```json
+{
+"access_token": "NCjOmSY1Lat3crhi6325sJ3BWjSde0619QDIWlE0qGvoYu7da3OihpxecBapA87HswLqMWuRSrQI2wiTDlkas4NWLbOFjnd9ljFsXLJEqrkJCi9sfG9rg9Fn0MgROQ44qY4cTJDtVEFENFxLyKof2ItibkMUFB8tMt42CAHBI5tUXbeJuztZNoUD2eURwnIhzlD6QAAo8j24wvmkcBxiRAdmDy22SPkoBP3iQyeFPrR1gJ6ZYRR5vWuC6TFSm9F4",
+"expires_in": 3600,
+"token_type": "bearer"
+}
+```
+
 And there you go, Enjoy!

@@ -39,3 +39,10 @@ and if successful you will see a json message of
 
 Where audience is the client id and the expires_in is the amount of time in seconds left before the token expires.
 
+If the token has expired or has been revoked, you will get a status cod of 400 Bad Request and the JSON message of
+
+```json
+{
+  "error": "invalid_token"
+}
+```

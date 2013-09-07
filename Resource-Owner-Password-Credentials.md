@@ -43,13 +43,14 @@ Authorization: Basic YWJjMTIzOnNzaC1zZWNyZXQ=
 
 In the payload section you want to set the Content-Type header to application/x-www-form-urlencoded and this to the raw payload
 ```html
-grant_type=password&username=bob&password=secret
+grant_type=password&username=bob&password=secret&scope=offline_access
 ```
 
 Click send and you should get back your access token that looks like this
 ```json
 {
 "access_token": "lTCGXgP0K6w2NTz9Zgi9UuBRgGc2dnWEwXsMUAmHz0V2aiKqLtoEFskhxWaGARgXHv3aDnzqfcxZ6IInVHt0R6yaszPmVhhGFKEPMs6Q2i3HJ8XA0KyoGd103zxlk0Gz5fKhHZOgO6n5qa0B0qKS2PYewn8bFkvT04sPxY4DDzQFhjuO4sRahoPV3OazMpomUWBNCEKrFSTjfgIRvfvqiOpDFcfT3Mj0hphcbSS5MLZWL2zkWWXC6AndXgbO7njk",
+"refresh_token": "c9pEaQvTXmJKm0CC5Aqu84HHvh2fDvxJ0LwAyf5Gn2IvwWxomK3V66WqAj0EiFBGDIwIQBm5TADAkoXlbuOSl2dEXBNs38k7Cl8G4aqFrJZXkBhpuB4oxGpCLAhndbSSX05cGfq1uNEAk3cRXKK7EHnLnYCJ2J5RfHaQwKVss8YFBrbpYEdODZ0Y0rKzKn0vNW3GSkhqIh7HnypqrKyH3054Qz8omPD9KZD1uBlFFM2aQH88qHMRV2X1zO2u0ViT",
 "expires_in": 3600,
 "token_type": "bearer"
 }

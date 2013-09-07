@@ -22,4 +22,20 @@ You should see the plain text of
 OAuth 2.0 Authorization Server
 ```
 
-which means it's up and running
+which means it's up and running.  Use any of the grant types to get a valid access token and then put that access token into the endpoint of 
+
+```html
+https://localhost:3000/api/tokeninfo?access_token=(your access token here)
+```
+
+and if successful you will see a json message of
+
+```json
+{
+  "audience": "abc123",
+  "expires_in": 3109
+}
+```
+
+Where audience is the client id and the expires_in is the amount of time in seconds left before the token expires.
+

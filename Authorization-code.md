@@ -97,7 +97,15 @@ You should then get back your user id like so
 }
 ```
 
-The scope=offline_access is optional above and by default if it is left out you will not get a refresh token.  However, if you do get a refresh token and want to retrieve an access token from it then you would use the same token endpoint above.  Go to your Advanced Rest Client and do a POST using the URL of
+The scope=offline_access is optional above and by default if it is left out you will not get a refresh token.  However, if you do get a refresh token and want to retrieve an access token from it then you would use the same token endpoint above.  In the header section add the key of Authorization with the value of the client id and client secret of one of the clients, separated by a ":" and base64 encoded.  You can use any online base64 encoder like this [one](http://www.motobit.com/util/base64-decoder-encoder.asp) to help you out.
+
+It will look like this in Raw if you're using "abc123:ssh-secret"
+
+```
+Authorization: Basic YWJjMTIzOnNzaC1zZWNyZXQ=
+```
+
+Then do a POST using the URL of
 
 ```html
 https://localhost:3000/oauth/token

@@ -12,6 +12,6 @@ Basic Authentication involving multiple devices authenticating
 
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)
 
-# OAuth2, Client Credentials Grant
+# Client Credentials Grant
 
-# OAuth2, Resource Owner Password Credentials Grant
+# Resource Owner Password Credentials Grant

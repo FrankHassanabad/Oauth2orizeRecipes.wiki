@@ -32,7 +32,7 @@ Each device must store the user's id and password in memory for the duration of 
 * You have to store the user's id and password in memory to make API calls
 * You have to send the user's id and password each time you make an API call
 * Each device is responsible for securely storing the user's id and password if using persistent sessions
-* The device's persistence session is limited to a maximum of a user's IT password policy
+* The device's persistence session is limited to the user's password policy
 * Cannot identify and track which device is making authentication calls
 * If a device is lost or compromised, the user has to reset their password.  In the interim, an attacker has full access to all systems in which that user's id and password are valid
 * No large well known technology company uses this approach

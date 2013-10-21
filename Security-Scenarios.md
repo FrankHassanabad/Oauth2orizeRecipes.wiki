@@ -6,5 +6,5 @@ Listed below are different security scenarios with notes on how each builds more
 
 Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero integration" point where you decide to not use OAuth2 at all.
 
-![Basic Auth User Sequence Diagram]([basic_auth_user.png])
+![Basic Auth User Sequence Diagram](basic_auth_user.png)
 

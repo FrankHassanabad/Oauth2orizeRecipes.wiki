@@ -2,7 +2,7 @@ Listed below are different security scenarios with notes on how each has more se
 
 # Basic Authentication
 
-Since major parts of OAuth2 are built on [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero implementation" point where you decide to not implement OAuth2 at all.  
+Since major parts of OAuth2 are built on [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it as a "zero implementation" point where you decide to not implement OAuth2 at all.  
 
 The basics of when a user authenticates using Basic Authentication
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)

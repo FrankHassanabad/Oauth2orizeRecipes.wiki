@@ -11,3 +11,16 @@ Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2
 Basic Authentication involving multiple devices authenticating
 
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)
+
+# Client Credentials Grant
+
+Used when a client requests an access token using only its client credentials.  However, you can use this grant type to send user id and passwords in exchange for access tokens.  Typically, you would use the "Resource Owner Password Credentials Grant" below as it was designed specifically for that purpose.  It's a slight misuse to send user id and passwords of users through the Client Credentials Grant, but I'm showing the misuse as it's still possible and viable in certain cases.
+
+![Client Credentials User Sequence Diagram](client_credentials_user.png)
+
+Basic Authentication involving multiple devices authenticating
+
+![Client Credentials Device Sequence Diagram](client_credentials_auth_devices.png)
+
+# Resource Owner Password Credentials Grant
+

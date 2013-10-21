@@ -32,6 +32,8 @@ Each device must store the user's id and password in memory for the duration of 
 * You have to store the user's id and password in memory to make API calls
 * You have to send the user's id and password each time you make an API call
 * Each device is responsible for securely storing the user's id and password if using persistent sessions
+* The device's persistence session is limited to a maximum of a user's IT password policy
+* Cannot identify and track which device is making authentication calls. 
 * If a device is lost or compromised, the user has to reset their password.  In the interim, an attacker has full access to all systems in which that user's id and password are valid.
 * No large well known technology company uses this approach
 * Not many medium to small sized technology companies even utilize this approach
@@ -86,20 +88,23 @@ The basics of the user authenticating with multiple devices using Client Credent
 
 ![Client Credentials Device Sequence Diagram](client_credentials_auth_devices.png)
 
-Each device must store the user's access token in memory for the duration of the session because each API call requires the user's access token to be sent.  Each device has a different access token.  Each access token can be individually revoked per device. If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's access token securely on the device.
+Each device must store the user's access token in memory for the duration of the session because each API call requires the user's access token to be sent.  Each device has a different and unique access token.  Each access token can be individually revoked per device. If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's access token securely on the device.
 
 **PROS:**  
-* Simple
-* Not many moving parts
+* Not difficult to understand
+* The user's password is only sent over the network for an initial handshake
+* The user's password never has to be stored on any device, including memory of the device
+* Access tokens are unique between devices 
+* If a device is lost or compromised, the access token has to be revoked.  However, the user does not have to reset their password.  In the interim, an attacker only has access to data that device has access to.
+* Access tokens can have variable life spans independent of a user's password policy.
+* Large and well known technology companies sometimes use this approach.
+* Many medium to small sized technology companies utilize this approach
 
 **CONS:**  
-* You have to store the user's id and password in memory to make API calls
-* You have to send the user's id and password each time you make an API call
-* Each device is responsible for securely storing the user's id and password if using persistent sessions
-* If a device is lost or compromised, the user has to reset their password.  In the interim, an attacker has full access to all systems in which that user's id and password are valid.
-* No large well known technology company uses this approach
-* Not many medium to small sized technology companies even utilize this approach
-
+* More moving parts
+* Cannot identify and track which device is making authentication calls. 
+* Cannot block a particular device from making authentication calls. 
+* It's a technical misuse to authenticate users this way. 
 
 # Resource Owner Password Credentials
 

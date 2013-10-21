@@ -37,7 +37,7 @@ Each device must store the user's id and password in memory for the duration of 
 * Cannot identify and track which device type is making authentication calls
 * If a device is lost or compromised, the user has to reset their password.  In the interim, an attacker has full access to all systems in which that user's id and password are valid
 * No large well known technology company uses this approach
-* Not many medium to small sized technology companies even utilize this approach
+* Not many medium to small sized technology companies utilize this approach
 
 # Client Credentials
 

@@ -8,7 +8,7 @@ Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2
 
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
 
-The diagram above shows the basics of when a user authenticates using Basic Authentication.   The message typically looks like 
+The diagram above shows the basics of when a user authenticates using Basic Authentication.   The API typically looks something like 
 
 ```
 GET product/API/endpoint HTTP/1.1

@@ -155,10 +155,10 @@ Resource Owner Password Credentials involving multiple devices authenticating
 
 ![Resource Owner Password Credentials Device Sequence Diagram](password_auth_devices.png)
 
-Each device type's software should have a unique client id and password/secret.  In the above example, there would be a total or three.  Each device must store the user's access token in memory for the duration of the session because each API call requires the user's access token to be sent.  Each device has a different and unique access token.  Each user's access token can be individually revoked per device. If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's access token securely on the device.  Each device type can be individually revoked. 
+Each device type's software should have a unique client id and password/secret.  In the above example, there would be a total or three.  One for Phone, PC, and Tablet.  Each device must store the user's access token in memory for the duration of the session because each API call requires the user's access token to be sent.  Each device has a different and unique access token.  Each user's access token can be individually revoked per device. If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's access token securely on the device.  Each device type can be individually revoked. 
 
 **PROS:**  
-* If the same client id/secret is used across all devices this operates identical to the Client Credentials
+* If the same client id/secret is used across all device types this operates identical to the Client Credentials
 * The user's password is only sent over the network for an initial handshake
 * The user's password never has to be stored on any device, including memory of the device
 * Access tokens are unique between devices 

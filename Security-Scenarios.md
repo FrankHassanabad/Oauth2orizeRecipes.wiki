@@ -88,11 +88,11 @@ The basics of the user authenticating with multiple devices using Client Credent
 
 Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's id and password securely on the device. 
 
-PROS:  
+**PROS:**  
 * Simple
 * Not many moving parts
 
-CONS:  
+**CONS:**  
 * You have to store the user's id and password in memory to make API calls
 * You have to send the user's id and password each time you make an API call
 * Each device is responsible for securely storing the user's id and password if using persistent sessions

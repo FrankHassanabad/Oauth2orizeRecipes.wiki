@@ -74,7 +74,7 @@ Step 3, Send access token with API call.
 ```
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com
-Authorization: Bearer nvhxw0MQf9CPbT2fr8FN4uUvGCSmCE2MiTIo14mniaaI5lJiLUwhs1OJc1d6blyJVFfPjlyFX
+Authorization: Bearer 2YotnFZFEjr1zCsicMWpAA
 ```
 
 Step 4, Receive data on successful authentication

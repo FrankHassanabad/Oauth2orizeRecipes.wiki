@@ -16,6 +16,8 @@ Host: server.example.com
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 ```
 
+where czZCaGRSa3F0MzpnWDFmQmF0M2JW is the user id and password Base64 Encoded.  You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
+
 Basic Authentication involving multiple devices authenticating
 
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)

@@ -43,7 +43,7 @@ Each device must store the user's id and password in memory for the duration of 
 
 This is for when a client requests an access token using only its client credentials.  A client is defined as a software program and client credentials is defined as a software program's own password that is separate from a user's password.  Sometimes the client's password is also referred to as its "client secret".  
 
-You can misuse this grant type to send user id and passwords in exchange for access tokens.  Typically, you would use the Resource Owner Password Credentials below as it was designed specifically for that purpose.  I'm showing this misuse as it's still possible to do and slightly simpler than the Resource Owner Password Credentials.
+You can misuse this grant type to send user id and passwords in exchange for access tokens.  Typically, you would use the Resource Owner Password Credentials below as it was designed specifically for that purpose.  I'm showing this misuse as it's possible to do and slightly simpler than the Resource Owner Password Credentials.
 
 The basics of when a user authenticates using Client Credentials
 

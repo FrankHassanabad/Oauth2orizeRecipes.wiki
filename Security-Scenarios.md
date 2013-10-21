@@ -18,9 +18,8 @@ Used when a client requests an access token using only its client credentials.  
 
 ![Client Credentials User Sequence Diagram](client_credentials_user.png)
 
-Basic Authentication involving multiple devices authenticating
+Client Credentials involving multiple devices authenticating
 
 ![Client Credentials Device Sequence Diagram](client_credentials_auth_devices.png)
 
 # Resource Owner Password Credentials Grant
-

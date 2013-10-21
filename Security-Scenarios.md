@@ -28,6 +28,7 @@ CONS:
 * Each device is responsible for securely storing the user's id and password if using persistent sessions
 * No large well known technology company utilize this approach
 * Not many medium to small sized technology companies utilize this approach
+* If a device is lost or compromised, the user has to reset their password.  In the interim, an attacker has full access to all systems in which that user's id and password are valid.
 
 # Client Credentials
 

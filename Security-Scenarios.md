@@ -6,8 +6,9 @@ Listed below are different security scenarios with notes on how each builds more
 
 Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero implementation" point where you decide to not implement OAuth2 at all.    
 
-Basics of when a user authenticates using Basic Authentication
+Basics of when a user authenticates using Basic Authentication.  
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
+Sample GET call
 ```
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com

@@ -103,8 +103,8 @@ Each device must store the user's access token in memory for the duration of the
 
 **CONS:**  
 * More moving parts
-* Cannot identify and track which device is making authentication calls
-* Cannot block a particular device from making authentication calls
+* Cannot identify and track which device type is making authentication calls
+* Cannot block a particular device type from making authentication calls
 * It's a technical misuse to authenticate users this way
 
 # Resource Owner Password Credentials

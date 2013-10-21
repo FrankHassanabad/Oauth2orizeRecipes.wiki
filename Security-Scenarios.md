@@ -28,7 +28,7 @@ Each device must store the user's id and password in memory for the duration of 
 * Simple
 * Not many moving parts
 
-CONS:  
+**CONS:**  
 * You have to store the user's id and password in memory to make API calls
 * You have to send the user's id and password each time you make an API call
 * Each device is responsible for securely storing the user's id and password if using persistent sessions

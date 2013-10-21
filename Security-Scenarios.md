@@ -9,17 +9,15 @@ Since major parts of OAuth2 are built on [Basic Authentication](http://www.ietf.
 The basics of when a user authenticates using Basic Authentication
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
 
-A sample API call would look like
-
+Step 1, Send Basic auth user id and password with API call 
 ```
-Step 1
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 ```
 
+Step 2, Receive data on successful authentication
 ```
-Step 2
 { json data returned }
 ```
 
@@ -50,16 +48,17 @@ The basics of when a user authenticates using Client Credentials
 
 A sample API call would look like
 
+Step 1, Send basic auth user id and password
 ```
-Step 1
 POST /token HTTP/1.1
 Host: server.example.com
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 Content-Type: application/x-www-form-urlencoded
 grant_type=client_credentials
 ```
+
+Step 2, Receive access token  
 ```
-Step 2
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=UTF-8
 Cache-Control: no-store
@@ -71,11 +70,16 @@ Pragma: no-cache
 }
 ```
 
+Step 3, Send access token with API call.
 ```
-Step 3
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com
 Authorization: Bearer czZCaGRSa3F0MzpnWDFmQmF0M2JW
+```
+
+Step 4, Receive data on successful authentication
+```
+{ json data returned }
 ```
 
 

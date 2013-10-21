@@ -27,6 +27,7 @@ Each device must store the user's id and password in memory for the duration of 
 **PROS:**  
 * Simple
 * Not many moving parts
+* It works
 
 **CONS:**  
 * You have to store the user's id and password in memory to make API calls

@@ -23,3 +23,9 @@ Client Credentials involving multiple devices authenticating
 ![Client Credentials Device Sequence Diagram](client_credentials_auth_devices.png)
 
 # Resource Owner Password Credentials
+
+![Resource Owner Password Credentials User Sequence Diagram](password_credentials.png)
+
+Resource Owner Password Credentials involving multiple devices authenticating
+
+![Resource Owner Password Credentials Device Sequence Diagram](password_auth_devices.png)

@@ -4,20 +4,29 @@ Listed below are different security scenarios with notes on how each builds more
 
 # Basic Authentication
 
-Since major parts of OAuth2 are built on [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero implementation" point where you decide to not implement OAuth2 at all.    
+Since major parts of OAuth2 are built on [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero implementation" point where you decide to not implement OAuth2 at all.  
 
+The basics of when a user authenticates using Basic Authentication
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
 
-The diagram above is the basics of when a user authenticates using Basic Authentication.  A sample HTTP GET looks like
+A sample API call would look like
+
 ```
+Step 1
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 ```
 
+```
+Step 2
+{ json data returned }
+```
+
+The basics of the user authenticating with multiple devices
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)
 
-The diagram above shows the user authenticating with multiple devices.  Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's id and password securely on the device. 
+Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's id and password securely on the device. 
 
 PROS:  
 * Simple
@@ -25,6 +34,7 @@ PROS:
 
 CONS:  
 * You have to store the user's id and password in memory to make API calls
+* You have to send the user's id and password each time you make an API call
 * Each device is responsible for securely storing the user's id and password if using persistent sessions
 * If a device is lost or compromised, the user has to reset their password.  In the interim, an attacker has full access to all systems in which that user's id and password are valid.
 * No large well known technology company uses this approach
@@ -32,9 +42,42 @@ CONS:
 
 # Client Credentials
 
-Used when a client requests an access token using only its client credentials.  However, you can use this grant type to send user id and passwords in exchange for access tokens.  Typically, you would use the "Resource Owner Password Credentials Grant" below as it was designed specifically for that purpose.  It's a slight misuse to send user id and passwords of users through the Client Credentials Grant, but I'm showing the misuse as it's still possible and viable in certain cases.
+Used when a client requests an access token using only its client credentials.  However, you can use this grant type to send user id and passwords in exchange for access tokens.  Typically, you would use the Resource Owner Password Credentials below as it was designed specifically for that purpose.  It's a misuse to send user id and passwords of users through the Client Credentials Grant, but I'm showing the misuse as it's still possible to do and slightly simpler than the Resource Owner Password Credentials.
+
+The basics of when a user authenticates using Client Credentials
 
 ![Client Credentials User Sequence Diagram](client_credentials_user.png)
+
+A sample API call would look like
+
+```
+Step 1
+POST /token HTTP/1.1
+Host: server.example.com
+Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
+Content-Type: application/x-www-form-urlencoded
+grant_type=client_credentials
+```
+```
+Step 2
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Cache-Control: no-store
+Pragma: no-cache
+{
+"access_token":"2YotnFZFEjr1zCsicMWpAA",
+"token_type":"bearer",
+"expires_in":3600,
+}
+```
+
+```
+Step 3
+GET product/API/endpoint HTTP/1.1
+Host: server.example.com
+Authorization: Bearer czZCaGRSa3F0MzpnWDFmQmF0M2JW
+```
+
 
 Client Credentials involving multiple devices authenticating
 

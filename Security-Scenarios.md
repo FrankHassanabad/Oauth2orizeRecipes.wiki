@@ -4,9 +4,17 @@ Listed below are different security scenarios with notes on how each builds more
 
 # Basic Authentication
 
-Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero integration" point where you decide to not use OAuth2 at all.
+Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero implementation" point where you decide to not implement OAuth2 at all.  
 
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
+
+The diagram above shows the basics of when a user authenticates using Basic Authentication.   The message typically looks like 
+
+```
+GET product/API/endpoint HTTP/1.1
+Host: server.example.com
+Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
+```
 
 Basic Authentication involving multiple devices authenticating
 

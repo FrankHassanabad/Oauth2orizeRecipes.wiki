@@ -6,10 +6,9 @@ Listed below are different security scenarios with notes on how each builds more
 
 Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2617.txt), I will list it first as a "zero implementation" point where you decide to not implement OAuth2 at all.    
 
-Basics of when a user authenticates using Basic Authentication.  
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
 
-Sample GET call
+The diagram above is the basics of when a user authenticates using Basic Authentication.  A sample GET call looks like the following
 ```
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com
@@ -18,12 +17,17 @@ Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)
 
-The diagram above shows the user authenticating with multiple devices.  Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If the device wants to remember the user for a long period of time it will have to store the user's id and password securely on the device. 
+The diagram above shows the user authenticating with multiple devices.  Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's id and password securely on the device. 
 
-PROS:   
+PROS:  
+Simple
 
 CONS:  
-You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
+* You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
+* You have to store the user's id and password in memory to make API calls.
+* Each device is responsible for securely storing the user's id and password if using persistent sessions.
+* No large well known technology company utilizes this approach. 
+* Most medium to small sized technology companies do not utilize this approach.
 
 # Client Credentials
 

@@ -8,6 +8,7 @@ Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2
 
 Basics of when a user authenticates using Basic Authentication.  
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
+
 Sample GET call
 ```
 GET product/API/endpoint HTTP/1.1

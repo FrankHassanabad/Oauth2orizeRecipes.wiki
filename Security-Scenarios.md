@@ -8,3 +8,6 @@ Since OAuth2 is based around [Basic Authentication](http://www.ietf.org/rfc/rfc2
 
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
 
+Basic Authentication involving multiple devices authenticating
+
+![Basic Auth Device Sequence Diagram](basic_auth_devices.png)

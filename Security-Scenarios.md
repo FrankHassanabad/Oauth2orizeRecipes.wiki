@@ -1,4 +1,4 @@
-Listed below are different security scenarios with notes on how each builds more security features than the previous one.  The intent is to keep the text lite and the summaries high level.  It's up to you and your needs to decide how much or how little security to implement.
+Listed below are different security scenarios with notes on how each has more security features than the previous one.  The intent is to keep the text lite and the summaries high level.  It's up to you and your needs to decide how much or how little security to implement.
 
 # Basic Authentication
 

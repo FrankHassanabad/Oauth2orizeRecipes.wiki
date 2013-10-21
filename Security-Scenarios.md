@@ -20,14 +20,14 @@ Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 The diagram above shows the user authenticating with multiple devices.  Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If a device wants to remember the user for a longer period of time, such as weeks at a time, that device will have to store the user's id and password securely on the device. 
 
 PROS:  
-Simple
+* Simple
+* Not many moving parts
 
 CONS:  
-* You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
-* You have to store the user's id and password in memory to make API calls.
-* Each device is responsible for securely storing the user's id and password if using persistent sessions.
-* No large well known technology company utilizes this approach. 
-* Most medium to small sized technology companies do not utilize this approach.
+* You have to store the user's id and password in memory to make API calls
+* Each device is responsible for securely storing the user's id and password if using persistent sessions
+* No large well known technology company utilize this approach
+* Not many medium to small sized technology companies utilize this approach
 
 # Client Credentials
 

@@ -98,7 +98,7 @@ Each device must store the user's access token in memory for the duration of the
 * Access tokens are unique between devices 
 * If a device is lost or compromised, the access token has to be revoked.  However, the user does not have to reset their password.  In the interim, an attacker only has access to data that particular device has access to.  The attacker cannot use the access token on any other device
 * Access tokens can have variable life spans independent of a user's password policy
-* Large and well known technology companies sometimes use this approach
+* Large and well known technology companies will use this approach (just not as a misuse as outlined here).
 * Many medium to small sized technology companies utilize this approach
 
 **CONS:**  

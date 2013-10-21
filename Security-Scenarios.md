@@ -8,7 +8,7 @@ Since major parts of OAuth2 are built on [Basic Authentication](http://www.ietf.
 
 ![Basic Auth User Sequence Diagram](basic_auth_user.png)
 
-The diagram above is the basics of when a user authenticates using Basic Authentication.  A sample HTTP GET looks like the following
+The diagram above is the basics of when a user authenticates using Basic Authentication.  A sample HTTP GET looks like
 ```
 GET product/API/endpoint HTTP/1.1
 Host: server.example.com

@@ -16,13 +16,13 @@ Host: server.example.com
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 ```
 
-Basic Authentication involving multiple devices authenticating
-
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)
 
-PROS: 
+The diagram above shows the user authenticating with multiple devices.  Each device must store the user's id and password in memory for the duration of the session because each API call requires the user's id and password to be sent.  If the device wants to remember the user for a long period of time it will have to store the user's id and password securely on the device. 
 
-CONS:
+PROS:   
+
+CONS:  
 You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
 
 # Client Credentials

@@ -16,11 +16,14 @@ Host: server.example.com
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 ```
 
-You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
-
 Basic Authentication involving multiple devices authenticating
 
 ![Basic Auth Device Sequence Diagram](basic_auth_devices.png)
+
+PROS: 
+
+CONS:
+You *must* use Basic Authentication over [SSL](http://tools.ietf.org/html/rfc6101).
 
 # Client Credentials
 

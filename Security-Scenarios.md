@@ -96,7 +96,7 @@ Each device must store the user's access token in memory for the duration of the
 * The user's password is only sent over the network for an initial handshake
 * The user's password never has to be stored on any device, including memory of the device
 * Access tokens are unique between devices 
-* If a device is lost or compromised, the access token has to be revoked.  However, the user does not have to reset their password.  In the interim, an attacker only has access to data that device has access to.  The attacker cannot use the access token on any other device
+* If a device is lost or compromised, the access token has to be revoked.  However, the user does not have to reset their password.  In the interim, an attacker only has access to data that particular device has access to.  The attacker cannot use the access token on any other device
 * Access tokens can have variable life spans independent of a user's password policy
 * Large and well known technology companies sometimes use this approach
 * Many medium to small sized technology companies utilize this approach
@@ -162,7 +162,7 @@ Each device type's software should have a unique client id and password/secret. 
 * The user's password is only sent over the network for an initial handshake
 * The user's password never has to be stored on any device, including memory of the device
 * Access tokens are unique between devices 
-* If a device is lost or compromised, the access token has to be revoked.  However, the user does not have to reset their password.  In the interim, an attacker only has access to data that device has access to. The attacker cannot use the access token on any other device
+* If a device is lost or compromised, the access token has to be revoked.  However, the user does not have to reset their password.  In the interim, an attacker only has access to data that that particular device has access to. The attacker cannot use the access token on any other device
 * Access tokens can have variable life spans independent of a user's password policy
 * You can block a particular device type from making authentication calls  
 * Optionally, if implemented more thoroughly, individual devices can be blocked

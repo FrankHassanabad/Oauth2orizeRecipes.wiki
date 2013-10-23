@@ -67,9 +67,9 @@ Content-Type: application/json;charset=UTF-8
 Cache-Control: no-store
 Pragma: no-cache
 {
-"access_token":"2YotnFZFEjr1zCsicMWpAA",
-"token_type":"bearer",
-"expires_in":3600,
+    "access_token":"2YotnFZFEjr1zCsicMWpAA",
+    "token_type":"bearer",
+    "expires_in":3600,
 }
 ```
 
@@ -133,9 +133,9 @@ Content-Type: application/json;charset=UTF-8
 Cache-Control: no-store
 Pragma: no-cache
 {
-"access_token":"2YotnFZFEjr1zCsicMWpAA",
-"token_type":"bearer",
-"expires_in":3600,
+    "access_token":"2YotnFZFEjr1zCsicMWpAA",
+    "token_type":"bearer",
+    "expires_in":3600,
 }
 ```
 

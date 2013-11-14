@@ -20,7 +20,7 @@ If you open your browser and go to
 https://localhost:3000
 ```
 
-You should see the plain text of 
+You should see the message of
 
 ```
 Welcome to OAuth 2.0.

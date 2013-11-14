@@ -20,10 +20,10 @@ If you open your browser and go to
 https://localhost:3000
 ```
 
-You should see the plain text of 
+You should see the message of 
 
 ```
-OAuth 2.0 Authorization Server
+Welcome to OAuth 2.0.
 ```
 
 which means it's up and running

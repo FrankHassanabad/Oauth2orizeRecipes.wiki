@@ -28,7 +28,7 @@ Welcome to OAuth 2.0.
 
 which means it's up and running
 
-In your Advanced Rest Client use this URL with GET
+In your Advanced Rest Client use this URL with POST
 ```html
 https://localhost:3000/oauth/token
 ```

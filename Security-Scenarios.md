@@ -1,4 +1,4 @@
-Listed below are different security scenarios with notes. The order is less security features to more.   The intent is to keep the text lite and the summaries high level.  It's up to you and your needs to decide how much or how little security to implement.
+Listed below are different security scenarios with notes. The order is less security features to more.   The intent is to keep the text light and the summaries high level.  It's up to you and your needs to decide how much or how little security to implement.
 
 # Basic Authentication
 
